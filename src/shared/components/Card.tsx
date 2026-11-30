@@ -1,0 +1,2 @@
+import type {ReactNode} from 'react';import {Icon} from './Icon';
+export function Card({title,subtitle,icon,action,children,className=''}:{title:string;subtitle?:string;icon:string;action?:ReactNode;children:ReactNode;className?:string}){return <section className={'card '+className}><div className="card-head"><Icon name={icon} size={23}/><div><h2>{title}</h2>{subtitle&&<p>{subtitle}</p>}</div>{action&&<div className="card-action">{action}</div>}</div>{children}</section>}
