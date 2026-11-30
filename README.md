@@ -2,10 +2,10 @@
 
 P02 — Aplicación meteorológica internacional en React, TypeScript y Open-Meteo.
 
-[Aplicación V0.1](https://weather-app-telefonia2.vercel.app)
+[Aplicación V0.2](https://weather-app-telefonia2.vercel.app)
 
 ## Estado
-Primera implementación publicada para revisión. 7 pruebas unitarias y 1 prueba de integración real superadas, TypeScript estricto y build Vite correctos, npm ci verificado, npm audit sin vulnerabilidades reportadas. No se considera finalizada.
+Revisión V0.2 publicada: 12 pruebas unitarias superadas, flujos Chromium con API real y 30 combinaciones pantalla/ancho verificadas. TypeScript, npm ci y build correctos, npm audit sin vulnerabilidades reportadas. Pendientes: auditoría integral, Safari real, fidelidad visual y aceptación de cierre.
 
 ## Desarrollo local
 Node 22.x (22.12+). 
@@ -24,5 +24,6 @@ Prueba real opcional en PowerShell: `$env:LIVE_WEATHER='1'; npm test; Remove-Ite
 - [Validación inicial](docs/validation-v0.1.md)
 - [Consolidación y despliegue](docs/deployment-v0.1.md)
 - [Recursos visuales](docs/assets.md)
+- [Validación V0.2](docs/validation-v0.2.md)
 
 Datos de Open-Meteo, uso no comercial. MIT.
