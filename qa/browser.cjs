@@ -31,6 +31,7 @@ await page.locator('.favorite-city').filter({hasText:'Santiago'}).click();await 
 
 assert.deepEqual(errors,[]);console.log('PASS no JavaScript errors');await ctx.close();
 
+await browser.close();browser=await playwright.launch({executablePath:await chromium.executablePath(),args:chromium.args,headless:true});
 const race=await browser.newContext({viewport:{width:390,height:844},locale:'es-CL'});const p=await race.newPage();p.setDefaultTimeout(18000);
 const start=Date.UTC(2026,10,30)/1000;
 const cityA={id:111,name:'Ciudad Alfa',country:'Chile',latitude:10,longitude:20,timezone:'UTC'},cityB={id:222,name:'Ciudad Beta',country:'Chile',latitude:11,longitude:21,timezone:'UTC'};
