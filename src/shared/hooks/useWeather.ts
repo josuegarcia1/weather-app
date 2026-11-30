@@ -1,14 +1,23 @@
 import {useEffect,useState,useRef,useCallback} from 'react';
 import {fetchWeather} from '../../core/api/weather';
+import {cityKey,readCache,writeCache,TTL} from '../../core/storage/cache';
 import type {City,Snapshot} from '../types/weather';
-const cache=new Map<number,Snapshot>(),TTL=600000;
-export function useWeather(city:City){const [state,setState]=useState<{id:number;data:Snapshot|null;loading:boolean;error:string|null}>(()=>({id:city.id,data:null,loading:true,error:null}));const [refresh,setRefresh]=useState(0);const sequence=useRef(0);const forced=useRef(false);
- const reload=useCallback(()=>{forced.current=true;setRefresh(n=>n+1)},[]);
- useEffect(()=>{const id=++sequence.current,controller=new AbortController(),prior=cache.get(city.id)??null;const force=forced.current;forced.current=false;
- if(prior&&!force&&Date.now()-prior.fetchedAt<TTL){setState({id:city.id,data:prior,loading:false,error:null});return}
- setState({id:city.id,data:prior,loading:true,error:null});
- fetchWeather(city,controller.signal).then(data=>{if(controller.signal.aborted||id!==sequence.current)return;cache.set(city.id,data);if(cache.size>30)cache.delete(cache.keys().next().value!);setState({id:city.id,data,loading:false,error:null})}).catch(e=>{if(controller.signal.aborted||id!==sequence.current)return;setState({id:city.id,data:prior,loading:false,error:e instanceof Error&&e.name!=='TimeoutError'?e.message:'La consulta tardó demasiado. Intenta nuevamente.'})});
- return ()=>controller.abort();
- },[city.id,city.latitude,city.longitude,refresh]);
- return {...(state.id===city.id?state:{id:city.id,data:null,loading:true,error:null}),reload};
+type State={key:string;data:Snapshot|null;loading:boolean;error:string|null};
+export function useWeather(city:City){
+ const key=cityKey(city);
+ const [state,setState]=useState<State>(()=>({key,data:null,loading:true,error:null}));
+ const [refresh,setRefresh]=useState(0);const seq=useRef(0),forced=useRef(false),busy=useRef(false);
+ const reload=useCallback(()=>{if(busy.current)return;forced.current=true;setRefresh(n=>n+1)},[]);
+ useEffect(()=>{const id=++seq.current,controller=new AbortController(),prior=readCache(city),force=forced.current;forced.current=false;
+ let timer:ReturnType<typeof setTimeout>|undefined;
+ const schedule=(data:Snapshot)=>{timer=setTimeout(()=>{if(document.visibilityState==='visible')reload()},Math.max(1000,TTL-(Date.now()-data.fetchedAt)))};
+ const resume=()=>{if(document.visibilityState==='visible'&&!busy.current){const cached=readCache(city);if(!cached||Date.now()-cached.fetchedAt>=TTL)reload()}};
+ document.addEventListener('visibilitychange',resume);
+ if(prior&&!force&&Date.now()-prior.fetchedAt<TTL){busy.current=false;setState({key,data:prior,loading:false,error:null});schedule(prior)}
+ else{busy.current=true;setState({key,data:prior,loading:true,error:null});
+ fetchWeather(city,controller.signal).then(data=>{if(controller.signal.aborted||id!==seq.current)return;writeCache(city,data);busy.current=false;setState({key,data,loading:false,error:null});schedule(data)}).catch(e=>{if(controller.signal.aborted||id!==seq.current)return;busy.current=false;setState({key,data:prior,loading:false,error:e instanceof Error&&e.name!=='TimeoutError'&&e.name!=='TypeError'?e.message:'No se pudo conectar al servicio meteorológico. Intenta nuevamente.'})})}
+ return()=>{controller.abort();busy.current=false;clearTimeout(timer);document.removeEventListener('visibilitychange',resume)};
+ },[key,refresh,reload]);
+ const active=state.key===key?state:{key,data:null,loading:true,error:null};
+ return {...active,stale:!!active.data&&Date.now()-active.data.fetchedAt>=TTL,reload};
 }
