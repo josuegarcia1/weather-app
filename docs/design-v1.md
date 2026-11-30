@@ -1,0 +1,17 @@
+# P02 — Diseño UX/UI V1.0
+Referencia seleccionada por el propietario: propuesta editorial de Santiago con panorama de los Andes, fondo marfil, acentos turquesa, titulares serif, navegación lateral y tarjetas blancas. La imagen compartida en el chat es la referencia original; todavía no se ha incorporado su archivo binario al repositorio.
+
+## Sistema visual
+Paleta aproximada derivada de la referencia: fondo #FAF6F0, superficie #FFFCF8, texto #172D35, turquesa principal #267B7C, turquesa suave #DDEDEA, azul cielo #DCEFF5, amarillo solar #F5B62E, borde #E7E1D8. Verificar contraste de cada combinación. Georgia o serif local para títulos, sans-serif de sistema para controles, cifras tabulares. Bordes redondeados 12–18 px, sombras suaves y espacios regulares. Iconografía meteorológica vectorial coherente.
+
+## Escritorio
+Sidebar 220–240 px, marca, navegación Inicio, Pronóstico, Indicadores, Favoritos y Configuración. Buscador global superior, actualización manual y selector de unidades. Rejilla principal aproximada 2:1: columna principal con panorama, condiciones actuales, pronóstico horario y semanal; columna secundaria con favoritos, indicadores y gráfico. El hero muestra la ciudad, región, país, fecha local, temperatura, condición, sensación, máxima/mínima, con contraste garantizado por gradiente o superficie. No incrustar la captura del prototipo como interfaz. Temperaturas, fechas y condiciones deben proceder exclusivamente de la API.
+
+## Adaptaciones de alcance
+Eliminar mapas, calidad del aire, alertas, avatar, creación de cuenta e inicio de sesión: no pertenecen a V1.0. Sustituir tarjeta promocional por acceso a favoritos. Pronóstico horario de 24 horas y semanal de siete días; no ofrecer controles de 48 horas sin implementación aprobada. Gráfico de temperatura y probabilidad de precipitación de 24 horas; selector de series y alternativa textual. Amanecer/atardecer de la referencia son datos adicionales visuales: propuestos opcionalmente con valores reales de la API, sin ampliar alcance sin aprobación. Favoritos sin temperaturas inventadas; si no existe dato válido, mostrar estado no disponible o solo nombre. Atribución visible Open-Meteo.
+
+## Imágenes
+Panorama de Santiago como imagen ilustrativa local, no como fotografía en vivo. Para otras ciudades usar fondo meteorológico genérico acorde al estado y al día/noche, sin identificarlo como panorama local; no simular imágenes específicas de todas las ciudades. Evitar servicios de imágenes externos, costes y dependencias innecesarias. Preparar recurso propio o autorizado y registrar origen; pendiente de implementación.
+
+## Responsive y UX
+Tablet: navegación compacta, dos columnas si caben. Móvil: marca 20 px, H1 24 px, H2 18 px, cuerpo 13–14 px, controles nativos >=16 px, temperatura destacada 44–52 px; valores sujetos a comprobación visual. Hero compacto, luego 24 horas, siete días, indicadores, gráfico y favoritos. Rejillas con minmax(0,1fr), sin overflow de página ni solapamientos. Pronóstico horario por bloques/paginación accesible sin desbordar página; controles táctiles >=44 px. No zoom automático ni doble toque involuntario. El propietario exigió en P01 escala fija incluso para pellizco; si se aplica también en P02, documentar limitación de accesibilidad y verificar Safari real. No afirmar conformidad WCAG. Estados de carga, vacío, error y datos desactualizados; sin textos de prueba ni datos falsos. Verificar seis anchos, todas las vistas, teclado y contraste antes del cierre.

@@ -1,6 +1,6 @@
 # P02 — Weather App | Alcance funcional V1.0
 
-Estado: propuesta para aprobación. Fecha: 30 de noviembre de 2026.
+Estado: aprobado por el propietario. Fecha: 30 de noviembre de 2026.
 P00 y P01 cerrados; P02 único proyecto activo. Repositorio personal verificado, rama master, MIT.
 
 ## Objetivo
@@ -59,4 +59,4 @@ Alertas oficiales de emergencia, radares/mapas animados, predicción propia, not
 - https://open-meteo.com/en/pricing
 - https://open-meteo.com/en/terms
 
-No se ha comenzado la programación. Alcance sujeto a aprobación del propietario.
+Alcance aprobado. Referencia visual seleccionada por el propietario; véase docs/design-v1.md. Programación pendiente de arquitectura.
