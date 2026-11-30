@@ -1,5 +1,5 @@
 # P02 — Arquitectura técnica V1.0
-Estado: propuesta para aprobación. Sin implementación ni instalación de paquetes.
+Estado: aprobado por el propietario. Implementación iniciada.
 
 ## Stack y estructura
 React funcional + TypeScript estricto, Vite, CSS3, Fetch API, LocalStorage, Vitest y Playwright. Node 22.x compatible con versiones exactas a verificar; lockfile real y npm ci. Sin Redux, backend, autenticación ni base de datos. Gráficos SVG declarativos en React, sin dependencia adicional si satisfacen alcance.
