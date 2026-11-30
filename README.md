@@ -1,11 +1,28 @@
 # Weather App
 
-P02 — React + TypeScript, pronósticos de Open-Meteo. Alcance, diseño y arquitectura aprobados. Implementación V0.1 en revisión: 7/7 pruebas, TypeScript y build correctos, consulta API real HTTP 200. Auditoría npm detectó tres vulnerabilidades; producción pendiente.
+P02 — Aplicación meteorológica internacional en React, TypeScript y Open-Meteo.
 
-Node 22.12+, npm ci (lockfile generado, instalación reproducible pendiente de prueba), npm test, npm run build, npm run dev.
+[Aplicación V0.1](https://weather-app-telefonia2.vercel.app)
 
-[Alcance](docs/scope-v1.md) · [Diseño](docs/design-v1.md) · [Arquitectura](docs/architecture-v1.md)
+## Estado
+Primera implementación publicada para revisión. 7 pruebas unitarias y 1 prueba de integración real superadas, TypeScript estricto y build Vite correctos, npm ci verificado, npm audit sin vulnerabilidades reportadas. No se considera finalizada.
 
-Uso no comercial, atribución Open-Meteo. MIT.
+## Desarrollo local
+Node 22.x (22.12+). 
+```sh
+npm ci
+npm run dev
+npm test
+npm run build
+```
+Prueba real opcional en PowerShell: `$env:LIVE_WEATHER='1'; npm test; Remove-Item Env:LIVE_WEATHER`.
 
-[Validación inicial](docs/validation-v0.1.md)
+## Documentación
+- [Alcance](docs/scope-v1.md)
+- [Diseño](docs/design-v1.md)
+- [Arquitectura](docs/architecture-v1.md)
+- [Validación inicial](docs/validation-v0.1.md)
+- [Consolidación y despliegue](docs/deployment-v0.1.md)
+- [Recursos visuales](docs/assets.md)
+
+Datos de Open-Meteo, uso no comercial. MIT.
