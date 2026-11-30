@@ -1,0 +1,61 @@
+{
+  "scores": {
+    "performance": 100,
+    "accessibility": 94,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audits": {
+    "prioritize-lcp-image": {
+      "score": 0.5,
+      "title": "Preload Largest Contentful Paint image",
+      "displayValue": "Est savings of 10 ms"
+    },
+    "label-content-name-mismatch": {
+      "score": 0,
+      "title": "Elements with visible text labels do not have matching accessible names."
+    },
+    "meta-viewport": {
+      "score": 0,
+      "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5."
+    },
+    "uses-long-cache-ttl": {
+      "score": 0.5,
+      "title": "Serve static assets with an efficient cache policy",
+      "displayValue": "3 resources found"
+    },
+    "render-blocking-resources": {
+      "score": 0,
+      "title": "Eliminate render-blocking resources",
+      "displayValue": "Est savings of 40 ms"
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 93 KiB"
+    },
+    "uses-text-compression": {
+      "score": 0,
+      "title": "Enable text compression",
+      "displayValue": "Est savings of 158 KiB"
+    },
+    "cache-insight": {
+      "score": 0,
+      "title": "Use efficient cache lifetimes",
+      "displayValue": "Est savings of 234 KiB"
+    },
+    "lcp-discovery-insight": {
+      "score": 0,
+      "title": "LCP request discovery"
+    },
+    "network-dependency-tree-insight": {
+      "score": 0,
+      "title": "Network dependency tree"
+    },
+    "render-blocking-insight": {
+      "score": 0,
+      "title": "Render blocking requests",
+      "displayValue": "Est savings of 40 ms"
+    }
+  }
+}

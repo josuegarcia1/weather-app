@@ -1,0 +1,182 @@
+[
+  {
+    "w": 375,
+    "id": "inicio",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 375,
+    "id": "pronostico",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 375,
+    "id": "indicadores",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 375,
+    "id": "favoritos",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 375,
+    "id": "configuracion",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "inicio",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "pronostico",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "indicadores",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "favoritos",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "configuracion",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              "meta[name=\"viewport\"]"
+            ],
+            "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+          }
+        ]
+      }
+    ]
+  }
+]

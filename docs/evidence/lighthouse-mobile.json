@@ -1,0 +1,105 @@
+{
+  "scores": {
+    "performance": 74,
+    "accessibility": 94,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audits": {
+    "first-contentful-paint": {
+      "score": 0.85,
+      "title": "First Contentful Paint",
+      "displayValue": "2.0 s"
+    },
+    "largest-contentful-paint": {
+      "score": 0.79,
+      "title": "Largest Contentful Paint",
+      "displayValue": "2.9 s"
+    },
+    "speed-index": {
+      "score": 0.94,
+      "title": "Speed Index",
+      "displayValue": "2.9 s"
+    },
+    "cumulative-layout-shift": {
+      "score": 0.26,
+      "title": "Cumulative Layout Shift",
+      "displayValue": "0.39"
+    },
+    "interactive": {
+      "score": 0.96,
+      "title": "Time to Interactive",
+      "displayValue": "2.9 s"
+    },
+    "uses-rel-preconnect": {
+      "score": 0,
+      "title": "Preconnect to required origins",
+      "displayValue": "Est savings of 140 ms"
+    },
+    "largest-contentful-paint-element": {
+      "score": 0,
+      "title": "Largest Contentful Paint element",
+      "displayValue": "2,950 ms"
+    },
+    "layout-shifts": {
+      "score": 0,
+      "title": "Avoid large layout shifts",
+      "displayValue": "1 layout shift found"
+    },
+    "prioritize-lcp-image": {
+      "score": 0.5,
+      "title": "Preload Largest Contentful Paint image",
+      "displayValue": "Est savings of 10 ms"
+    },
+    "label-content-name-mismatch": {
+      "score": 0,
+      "title": "Elements with visible text labels do not have matching accessible names."
+    },
+    "meta-viewport": {
+      "score": 0,
+      "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5."
+    },
+    "uses-long-cache-ttl": {
+      "score": 0.5,
+      "title": "Serve static assets with an efficient cache policy",
+      "displayValue": "3 resources found"
+    },
+    "render-blocking-resources": {
+      "score": 0,
+      "title": "Eliminate render-blocking resources",
+      "displayValue": "Est savings of 150 ms"
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 91 KiB"
+    },
+    "uses-text-compression": {
+      "score": 0,
+      "title": "Enable text compression",
+      "displayValue": "Est savings of 158 KiB"
+    },
+    "cache-insight": {
+      "score": 0,
+      "title": "Use efficient cache lifetimes",
+      "displayValue": "Est savings of 234 KiB"
+    },
+    "cls-culprits-insight": {
+      "score": 0,
+      "title": "Layout shift culprits"
+    },
+    "lcp-discovery-insight": {
+      "score": 0,
+      "title": "LCP request discovery"
+    },
+    "network-dependency-tree-insight": {
+      "score": 0,
+      "title": "Network dependency tree"
+    },
+    "render-blocking-insight": {
+      "score": 0,
+      "title": "Render blocking requests",
+      "displayValue": "Est savings of 150 ms"
+    }
+  }
+}
